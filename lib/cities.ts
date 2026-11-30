@@ -29,7 +29,7 @@ export const CITIES: CityContent[] = [
       'Belo Horizonte mistura prédios residenciais, condomínios, comércios e casas, e cada tipo de imóvel tem seus problemas mais comuns. Em apartamentos, o entupimento costuma aparecer na pia da cozinha ou na coluna de esgoto que atende vários andares. Em casas, na caixa de gordura, na caixa de inspeção ou na rede que leva o esgoto até a rua.',
       'A equipe da Prumo atende todas as regionais de BH com máquina rotativa e hidrojateamento. Antes de qualquer serviço, explicamos o que está acontecendo e apresentamos o orçamento. Atendemos moradores, síndicos, comércios e empresas.',
     ],
-    image: '/images/hero-desentupimento.webp',
+    image: '/images/equipe-prumo-hidrojateamento.webp',
     imageAlt: 'Equipe da Prumo Desentupidora realizando desentupimento com máquina',
     regionsTitle: 'Regionais de BH atendidas',
     regions: [

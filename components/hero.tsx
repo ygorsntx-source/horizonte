@@ -27,7 +27,7 @@ export function Hero() {
     <section className="relative overflow-hidden bg-brand-navy text-white">
       <div className="absolute inset-0">
         <Image
-          src="/images/hero-desentupimento.webp"
+          src="/images/equipe-prumo-hidrojateamento.webp"
           alt="Equipe da Prumo Desentupidora realizando desentupimento com máquina"
           fill
           loading="eager"
