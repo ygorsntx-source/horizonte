@@ -16,7 +16,7 @@ export const GOOGLE_REVIEWS_URL = `https://search.google.com/local/reviews?place
 
 export const GOOGLE_WRITE_REVIEW_URL = `https://search.google.com/local/writereview?placeid=${GOOGLE_PLACE_ID}`
 
-// Conferido no Google em 01/12/2026
+// Conferido no Google em 01/01/2027
 export const GOOGLE_RATING = {
   value: 4.9,
   count: 7,
